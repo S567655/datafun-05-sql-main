@@ -1,3 +1,4 @@
+# Spring 2026
 # datafun-05-sql
 
 This project partially completes the requirements for [datafun-05-spec](https://github.com/denisecase/datafun-05-spec).
